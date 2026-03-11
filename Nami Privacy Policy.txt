@@ -1,0 +1,65 @@
+🔒 Nami Bot – Privacy Policy
+
+Last Updated: March 11, 2026
+
+This Privacy Policy explains how Nami collects, uses, and protects information when you use the bot on Discord.
+
+By using Nami, you agree to this Privacy Policy.
+
+1. Information We Collect
+
+Nami may collect and store limited data required for the bot to function properly. This may include:
+
+User ID – to execute commands and manage bot features
+
+Server (Guild) ID – to store server-specific settings
+
+Channel ID – for command responses and configuration
+
+Command usage – to improve functionality and performance
+
+Nami does not collect personal information such as passwords, emails, or private messages.
+
+2. How We Use the Data
+
+The collected data is used only for:
+
+Running bot commands
+
+Saving server configurations
+
+Improving bot performance
+
+Preventing abuse or misuse
+
+Your data is never sold or shared with third parties.
+
+3. Data Storage
+
+Data collected by Nami may be stored securely in databases used by the bot.
+This data is kept only as long as necessary for bot functionality.
+
+4. Data Removal
+
+Server administrators may request data removal by:
+
+Removing Nami from their server, or
+
+Contacting the bot developer through the official support server.
+
+Once requested, the stored data related to the server can be deleted.
+
+5. Third-Party Services
+
+Nami operates on the Discord platform, which has its own Privacy Policy.
+Users should also review Discord's policies when using the platform.
+
+6. Policy Updates
+
+This Privacy Policy may be updated at any time.
+Continued use of Nami after changes means you accept the updated policy.
+
+7. Contact / Support
+
+If you have questions about this Privacy Policy, you can contact the bot developer through the official Nami Support Server.
+
